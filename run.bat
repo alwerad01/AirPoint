@@ -2,9 +2,4 @@
 setlocal
 cd /d "%~dp0"
 
-where py >nul 2>nul
-if %errorlevel%==0 (
-  py -m http.server 8000 --bind 127.0.0.1
-) else (
-  python -m http.server 8000 --bind 127.0.0.1
-)
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0start-airpoint.ps1"

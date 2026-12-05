@@ -119,7 +119,24 @@ cd AirPoint
 
 ---
 
-## Step 7: Stop the Server When Finished
+## Step 7: Present an Animated PowerPoint Deck (Windows)
+
+1. Run AirPoint with **`run.bat`**. This starts the local PowerPoint bridge along with the web server.
+2. Open `http://localhost:8000/powerpoint-presenter.html`.
+3. If your presentation is already open in desktop PowerPoint, choose **Start slideshow** in AirPoint. Or press `F5` in PowerPoint; AirPoint will detect and attach to the running slideshow. Choose **Open PowerPoint** when you want to pick a different presentation.
+4. Start the camera in AirPoint and use the gesture guide:
+   - **Open palm / closed fist:** advance or go back through PowerPoint's animation steps and slides.
+   - **V sign:** turn the PowerPoint laser on or off.
+   - **Index finger:** aim the pointer; AirPoint shows its mapped position on the PowerPoint display. **Pinch thumb and index finger** to click.
+   - **Three fingers held for about one second:** toggle the black screen.
+
+Desktop PowerPoint must be installed. Keep AirPoint visible while presenting; a second display works best because the browser may slow down when hidden. Pointer aiming is mapped to the primary display.
+
+Keep the pointing finger inside the camera frame. If tracking pauses, AirPoint holds the last target and shows a status message; bring your hand back into view to resume. Moving the camera farther away or using a wider camera view gives your hand more room.
+
+---
+
+## Step 8: Stop the Server When Finished
 
 1. Click the terminal window where the server is running.
 2. Press **`Ctrl + C`** (or simply close the terminal window).

@@ -71,6 +71,7 @@
 .ppt-gesture-guide > .eyebrow { margin: 0 0 1px; }
 .ppt-gesture-guide > div { display: flex; align-items: center; gap: 10px; min-height: 38px; padding: 5px 9px; border: 1px solid rgba(45, 83, 67, 0.08); border-radius: 11px; background: rgba(255, 255, 255, 0.38); }
 .ppt-gesture-guide > div > span { width: 32px; flex: 0 0 32px; color: var(--green-dark); font-size: 18px; text-align: center; }
+.ppt-gesture-guide .ppt-three-finger-icon { width: 62px; flex-basis: 62px; font: 500 9px var(--mono); white-space: nowrap; }
 .ppt-gesture-guide p { margin: 0; display: grid; gap: 2px; }
 .ppt-gesture-guide strong { color: #34483f; font-size: 11px; }
 .ppt-gesture-guide small { color: var(--muted); font-size: 9.5px; }
